@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thep-Amnuay Hatyai School Mockup</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap');
+        body { font-family: 'Kanit', sans-serif; }
+    </style>
+</head>
+<body class="bg-purple-50 text-gray-800">
+
+    <header class="bg-white px-6 py-3 flex flex-wrap justify-between items-center shadow-sm text-sm">
+        <div class="flex items-center space-x-3">
+            <img src="image.png" alt="โลโก้โรงเรียนเทพอำนวยหาดใหญ่" class="w-14 h-14 object-contain rounded-full shadow-sm">
+            <div>
+                <h1 class="text-xl font-bold text-purple-900 leading-none">โรงเรียนเทพอำนวยหาดใหญ่</h1>
+                <span class="text-xs text-gray-500">THEP-AMNUAY HATYAI SCHOOL</span>
+            </div>
+        </div>
+        
+        <div class="flex items-center space-x-4 mt-2 sm:mt-0">
+            <div class="relative">
+                <input type="text" placeholder="ค้นหา..." class="bg-gray-100 rounded-full px-4 py-1 pr-8 text-xs focus:outline-none focus:ring-2 focus:ring-purple-400">
+                <i class="fa-solid fa-magnifying-glass absolute right-3 top-2 text-gray-400 text-xs"></i>
+            </div>
+            <div class="flex space-x-2 text-purple-600">
+                <a href="#" class="hover:text-purple-800 transition"><i class="fa-brands fa-facebook text-lg"></i></a>
+                <a href="#" class="hover:text-purple-800 transition"><i class="fa-brands fa-tiktok text-lg"></i></a>
+                <a href="#" class="hover:text-purple-800 transition"><i class="fa-brands fa-youtube text-lg"></i></a>
+                <a href="#" class="hover:text-purple-800 transition"><i class="fa-brands fa-line text-lg"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="bg-white border-t border-b px-6 py-2 flex flex-wrap justify-center space-x-1 md:space-x-4 text-sm font-medium">
+        <a href="#" class="bg-pink-500 text-white px-4 py-1.5 rounded-full shadow">หน้าแรก</a>
+        <a href="#" class="text-purple-900 px-3 py-1.5 hover:bg-purple-100 rounded-full transition">เกี่ยวกับโรงเรียน <i class="fa-solid fa-chevron-down text-xs"></i></a>
+        <a href="#" class="text-purple-900 px-3 py-1.5 hover:bg-purple-100 rounded-full transition">ข่าวประชาสัมพันธ์</a>
+        <a href="#" class="text-purple-900 px-3 py-1.5 hover:bg-purple-100 rounded-full transition">กลุ่มสาระการเรียนรู้ <i class="fa-solid fa-chevron-down text-xs"></i></a>
+        <a href="#" class="text-purple-900 px-3 py-1.5 hover:bg-purple-100 rounded-full transition">งานบริหาร <i class="fa-solid fa-chevron-down text-xs"></i></a>
+        <a href="#" class="text-purple-900 px-3 py-1.5 hover:bg-purple-100 rounded-full transition">บริการนักเรียน <i class="fa-solid fa-chevron-down text-xs"></i></a>
+    </nav>
+
+    <section class="mx-4 my-4">
+        <div class="w-full h-80 sm:h-auto aspect-none sm:aspect-video max-h-[520px] rounded-3xl relative overflow-hidden shadow-lg bg-purple-950 flex items-center">
+            
+            <video id="video1" autoplay muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 transition-opacity duration-700 opacity-100">
+                <source src="tep.mp4" type="video/mp4">
+                เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอ
+            </video>
+
+            <video id="video2" autoplay muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 transition-opacity duration-700 opacity-0">
+                <source src="tep2.mp4" type="video/mp4">
+            </video>
+
+            <video id="video3" autoplay muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 transition-opacity duration-700 opacity-0">
+                <source src="tep3.mp4" type="video/mp4">
+            </video>
+            
+            <div class="absolute inset-0 bg-gradient-to-r from-purple-950/90 via-purple-900/50 to-transparent z-10"></div>
+
+            <div class="z-20 max-w-4xl pl-8 md:pl-16 text-white py-6 pr-4">
+                <span class="bg-yellow-400 text-purple-950 font-bold px-4 py-1 rounded-full text-xs md:text-sm shadow-sm inline-block">โรงเรียนแห่งความสุข</span>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mt-4 leading-tight">
+                    ปลูกฝังคุณธรรม นำความรู้ <span class="text-yellow-300">สู่อนาคตที่สดใส</span>
+                </h2>
+                <p class="mt-3 text-sm md:text-lg opacity-90 font-light">อนุบาล - ม.3 พร้อมก้าวสู่โลกอนาคต AI</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="mx-4 my-6 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+        <div class="bg-white p-4 rounded-2xl shadow-sm flex items-center space-x-3 border-b-4 border-pink-500 hover:shadow-md transition">
+            <div class="w-12 h-12 bg-pink-100 text-pink-500 rounded-full flex items-center justify-center text-xl flex-shrink-0"><i class="fa-solid fa-book-open"></i></div>
+            <div><p class="font-bold text-sm text-gray-700">หลักสูตร</p><span class="text-xs text-gray-400">ครบครันทุกช่วงชั้น</span></div>
+        </div>
+        <div class="bg-white p-4 rounded-2xl shadow-sm flex items-center space-x-3 border-b-4 border-yellow-500 hover:shadow-md transition">
+            <div class="w-12 h-12 bg-yellow-100 text-yellow-600 rounded-full flex items-center justify-center text-xl flex-shrink-0"><i class="fa-solid fa-trophy"></i></div>
+            <div><p class="font-bold text-sm text-gray-700">กิจกรรมเด่น</p><span class="text-xs text-gray-400">พัฒนาผู้เรียนรอบด้าน</span></div>
+        </div>
+        <div class="bg-white p-4 rounded-2xl shadow-sm flex items-center space-x-3 border-b-4 border-purple-500 hover:shadow-md transition">
+            <div class="w-12 h-12 bg-purple-100 text-purple-500 rounded-full flex items-center justify-center text-xl flex-shrink-0"><i class="fa-solid fa-handshake-angle"></i></div>
+            <div><p class="font-bold text-sm text-gray-700">ระบบดูแลช่วยเหลือ</p><span class="text-xs text-gray-400">ใส่ใจนักเรียนทุกคน</span></div>
+        </div>
+        <div class="bg-white p-4 rounded-2xl shadow-sm flex items-center space-x-3 border-b-4 border-green-500 hover:shadow-md transition">
+            <div class="w-12 h-12 bg-green-100 text-green-500 rounded-full flex items-center justify-center text-xl flex-shrink-0"><i class="fa-solid fa-shield-halved"></i></div>
+            <div><p class="font-bold text-sm text-gray-700">ความปลอดภัย</p><span class="text-xs text-gray-400">ห่วงใย ใส่ใจทุกวัน</span></div>
+        </div>
+        <div class="bg-white p-4 rounded-2xl shadow-sm flex items-center space-x-3 border-b-4 border-blue-500 hover:shadow-md transition">
+            <div class="w-12 h-12 bg-blue-100 text-blue-500 rounded-full flex items-center justify-center text-xl flex-shrink-0"><i class="fa-solid fa-laptop-code"></i></div>
+            <div><p class="font-bold text-sm text-gray-700">เทคโนโลยีการศึกษา</p><span class="text-xs text-gray-400">ก้าวทันโลกอนาคต</span></div>
+        </div>
+    </section>
+
+    <main class="mx-4 my-6 grid grid-cols-1 lg:grid-cols-3 gap-6">
+        
+        <div class="lg:col-span-2 space-y-6">
+            <div class="bg-white p-6 rounded-3xl shadow-sm">
+                <h3 class="text-lg font-bold text-purple-900 border-b pb-2 mb-4"><i class="fa-solid fa-graduation-cap mr-2"></i>ระดับชั้นที่เปิดสอน</h3>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="bg-pink-50/60 p-4 rounded-2xl text-center border border-pink-100 flex flex-col justify-between">
+                        <div>
+                            <h4 class="text-xl font-bold text-pink-600">อนุบาล</h4>
+                            <p class="text-xs text-gray-500 mt-1">(อ.1 - อ.3)</p>
+                            <div class="my-4 h-28 bg-white rounded-xl flex items-center justify-center border border-pink-100 text-pink-400 font-medium text-xs shadow-inner">พื้นที่ใส่รูปนักเรียนอนุบาล</div>
+                        </div>
+                        <button class="bg-pink-500 text-white text-xs font-medium py-2 rounded-full w-full hover:bg-pink-600 shadow-sm transition">ดูรายละเอียด</button>
+                    </div>
+
+                    <div class="bg-yellow-50/60 p-4 rounded-2xl text-center border border-yellow-100 flex flex-col justify-between">
+                        <div>
+                            <h4 class="text-xl font-bold text-yellow-600">ประถมศึกษา</h4>
+                            <p class="text-xs text-gray-500 mt-1">(ป.1 - ป.6)</p>
+                            <div class="my-4 h-28 bg-white rounded-xl flex items-center justify-center border border-yellow-100 text-yellow-500 font-medium text-xs shadow-inner">พื้นที่ใส่รูปนักเรียนประถม</div>
+                        </div>
+                        <button class="bg-yellow-500 text-white text-xs font-medium py-2 rounded-full w-full hover:bg-yellow-600 shadow-sm transition">ดูรายละเอียด</button>
+                    </div>
+
+                    <div class="bg-green-50/60 p-4 rounded-2xl text-center border border-green-100 flex flex-col justify-between">
+                        <div>
+                            <h4 class="text-xl font-bold text-green-600">มัธยมศึกษาตอนต้น</h4>
+                            <p class="text-xs text-gray-500 mt-1">(ม.1 - ม.3)</p>
+                            <div class="my-4 h-28 bg-white rounded-xl flex items-center justify-center border border-green-100 text-green-500 font-medium text-xs shadow-inner">พื้นที่ใส่รูปนักเรียนมัยม</div>
+                        </div>
+                        <button class="bg-green-500 text-white text-xs font-medium py-2 rounded-full w-full hover:bg-green-600 shadow-sm transition">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-br from-purple-600 to-indigo-700 text-white p-6 rounded-3xl shadow-md">
+                <h3 class="text-lg font-bold mb-4"><i class="fa-solid fa-user-gear mr-2"></i>เมนูระบบสำหรับนักเรียน</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center text-xs">
+                    <a href="#" class="bg-white/10 p-3 rounded-xl hover:bg-white/20 border border-white/10 transition"><i class="fa-solid fa-square-poll-vertical text-xl block mb-1.5 text-yellow-300"></i> ระบบเช็คผลการเรียน</a>
+                    <a href="#" class="bg-white/10 p-3 rounded-xl hover:bg-white/20 border border-white/10 transition"><i class="fa-solid fa-calendar-days text-xl block mb-1.5 text-yellow-300"></i> ตารางเรียน/ตารางสอบ</a>
+                    <a href="#" class="bg-white/10 p-3 rounded-xl hover:bg-white/20 border border-white/10 transition"><i class="fa-solid fa-cloud-arrow-down text-xl block mb-1.5 text-yellow-300"></i> ดาวน์โหลดเอกสาร</a>
+                    <a href="#" class="bg-white/10 p-3 rounded-xl hover:bg-white/20 border border-white/10 transition"><i class="fa-solid fa-graduation-cap text-xl block mb-1.5 text-yellow-300"></i> E-Learning</a>
+                </div>
+                <div class="mt-5 text-center">
+                    <button class="bg-yellow-400 text-purple-950 px-8 py-2.5 rounded-full font-bold shadow-md hover:bg-yellow-300 hover:scale-105 transition-all duration-200">เข้าสู่ระบบนักเรียน</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="space-y-4">
+            <div class="bg-white p-6 rounded-3xl shadow-sm">
+                <div class="flex justify-between items-center border-b pb-2 mb-4">
+                    <h3 class="text-lg font-bold text-purple-900"><i class="fa-solid fa-bullhorn mr-2"></i>ข่าวประชาสัมพันธ์</h3>
+                    <a href="#" class="text-xs text-purple-500 hover:underline">ดูทั้งหมด</a>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="flex items-start space-x-3 border-b pb-3 border-gray-100 group">
+                        <div class="w-16 h-16 bg-gray-100 rounded-lg flex-shrink-0 flex items-center justify-center font-medium text-[10px] text-gray-400 group-hover:bg-purple-50 transition border border-gray-200/60">ภาพข่าว</div>
+                        <div>
+                            <span class="text-[10px] bg-purple-100 text-purple-700 px-2 py-0.5 rounded font-medium">18 มิ.ย. 2569</span>
+                            <p class="text-xs font-medium text-gray-700 mt-1 line-clamp-2 group-hover:text-purple-600 cursor-pointer transition">กิจกรรมเลือกตั้งประธานนักเรียน ประจำปีการศึกษา 2569</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-3 border-b pb-3 border-gray-100 group">
+                        <div class="w-16 h-16 bg-gray-100 rounded-lg flex-shrink-0 flex items-center justify-center font-medium text-[10px] text-gray-400 group-hover:bg-purple-50 transition border border-gray-200/60">ภาพข่าว</div>
+                        <div>
+                            <span class="text-[10px] bg-purple-100 text-purple-700 px-2 py-0.5 rounded font-medium">18 มิ.ย. 2569</span>
+                            <p class="text-xs font-medium text-gray-700 mt-1 line-clamp-2 group-hover:text-purple-600 cursor-pointer transition">กิจกรรมวันไหว้ครู ประจำปีการศึกษา 2569</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-3 group">
+                        <div class="w-16 h-16 bg-gray-100 rounded-lg flex-shrink-0 flex items-center justify-center font-medium text-[10px] text-gray-400 group-hover:bg-purple-50 transition border border-gray-200/60">ภาพข่าว</div>
+                        <div>
+                            <span class="text-[10px] bg-purple-100 text-purple-700 px-2 py-0.5 rounded font-medium">12 พ.ค. 2569</span>
+                            <p class="text-xs font-medium text-gray-700 mt-1 line-clamp-2 group-hover:text-purple-600 cursor-pointer transition">ประกาศเปิดภาคเรียนที่ 1/2569 และกำหนดการเปิดภาคเรียน</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-purple-900 text-white text-xs px-6 py-5 mt-8 flex flex-wrap justify-between items-center">
+        <div class="space-y-1.5">
+            <p class="flex items-center"><i class="fa-solid fa-location-dot mr-2 text-pink-400 text-sm"></i> 382 ถนนราษฎร์อุทิศ ตำบลหาดใหญ่ อำเภอหาดใหญ่ จังหวัดสงขลา 90110</p>
+            <p class="flex items-center"><i class="fa-solid fa-phone mr-2 text-pink-400"></i> 074-252-838</p>
+        </div>
+        <div class="mt-3 md:mt-0 text-purple-300">
+            © 2026 THEP-AMNUAY HATYAI SCHOOL. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        const playlist = [
+            document.getElementById('video1'),
+            document.getElementById('video2'),
+            document.getElementById('video3')
+        ];
+        
+        let currentIdx = 0;
+
+        // ฟังก์ชันสั่งให้วิดีโอตัวแรกเริ่มทำงานทันทีเมื่อโหลดหน้าเว็บสำเร็จ
+        window.addEventListener('DOMContentLoaded', () => {
+            if(playlist[0]) {
+                playlist[0].play().catch(err => console.log("Autoplay บล็อกโดยเบราว์เซอร์จนกว่าจะมีรีแอคชันจากผู้ใช้:", err));
+            }
+        });
+
+        function playNext() {
+            const currentVideo = playlist[currentIdx];
+            const nextIdx = (currentIdx + 1) % playlist.length;
+            const nextVideo = playlist[nextIdx];
+
+            // ทำเอฟเฟกต์ Fade สลับความโปร่งใส
+            currentVideo.classList.replace('opacity-100', 'opacity-0');
+            nextVideo.classList.replace('opacity-0', 'opacity-100');
+
+            // เริ่มเล่นไฟล์ถัดไปจากจุดเริ่มต้น
+            nextVideo.currentTime = 0;
+            nextVideo.play().catch(error => console.log("Video play interrupted:", error));
+
+            currentIdx = nextIdx;
+        }
+
+        // ดักจับเมื่อวิดีโอแต่ละตัวเล่นจบ ให้เรียกฟังก์ชันเปลี่ยนตัวถัดไป
+        playlist.forEach(video => {
+            if(video) {
+                video.addEventListener('ended', playNext);
+            }
+        });
+    </script>
+
+</body>
+</html>
